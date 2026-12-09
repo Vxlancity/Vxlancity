@@ -39,7 +39,7 @@ I also build custom websites and web apps **for free on request**. Donations or 
 |:--:|---|---|---|
 | 🎮 | **[Caretakers Multiplayer](https://github.com/Bemno/Caretakers-Multiplayer)** | Co-op mod for The Last Caretaker. I am part of the development team. | Lua · Python |
 | 🚢 | **[Caretakers Multiplayer · Server Egg](https://github.com/Vxlancity/CareTakers-multiplayer-serveregg)** | Puts a co-op host for the mod on a game server, so nobody has to host from their own PC. | Shell · Pterodactyl |
-| 🌍 | **[Aera Craft](https://github.com/Vxlancity/Aera-imp-daten)** | German season-based Minecraft SMP network, run with [xTobiLive](https://www.twitch.tv/xtobiilive) as co-owner. More modes are on the way. | Minecraft |
+| 🌍 | **[Aera Craft](https://github.com/Vxlancity/Aera-imp-daten)** | German season-based Minecraft SMP network, owned by [xTobiLive](https://www.twitch.tv/xtobiilive), with me at his side. More modes are on the way. | Minecraft |
 | 🧩 | **[VxPlugins](https://github.com/Vxlancity/VxPlugins)** | Plugins, open source and MIT licensed. | Java |
 | 🖥️ | **[Portfolio](https://github.com/Vxlancity/portfolio)** | My personal site and project showcase. | Next.js · TypeScript |
 | 🛒 | **Vxlancity Store** | E-commerce platform with Apple-style interactions. Reached 25,000+ € in sales. Discontinued. | - |
@@ -62,7 +62,7 @@ Creators and streamers I had the pleasure to work with:
 | [einHolzkopf](https://www.youtube.com/@einHolzkopf) | YouTube |
 | [Tuubaa](https://youtube.com/@tuubaa) | YouTube |
 | [Giggand](https://twitch.tv/giggand) | Twitch |
-| [xTobiLive](https://www.twitch.tv/xtobiilive) | Twitch · Aera Craft co-owner |
+| [xTobiLive](https://www.twitch.tv/xtobiilive) | Twitch · Aera Craft owner |
 
 ### 📈 `$ stats`
 
