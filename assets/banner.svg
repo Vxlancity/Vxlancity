@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Vxlancity - developer, UI/UX, performance">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12041F"/>
+      <stop offset="55%" stop-color="#2A0B45"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5E8FF"/>
+      <stop offset="45%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="240" rx="18" fill="url(#bg)"/>
+
+  <circle cy="60" r="130" fill="url(#glow)">
+    <animate attributeName="cx" values="140;840;140" dur="16s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="200" r="150" fill="url(#glow)">
+    <animate attributeName="cx" values="850;180;850" dur="21s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect y="0" width="130" height="240" fill="#FFFFFF" opacity="0.06">
+    <animate attributeName="x" values="-140;1060" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <g fill="#C084FC">
+    <circle cx="110" cy="196" r="3" opacity="0.8">
+      <animate attributeName="cy" values="196;178;196" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.25;0.8" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="48" r="2.5" opacity="0.6">
+      <animate attributeName="cy" values="48;34;48" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="206" r="2" opacity="0.7">
+      <animate attributeName="cy" values="206;190;206" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="900" cy="70" r="3" opacity="0.5">
+      <animate attributeName="cy" values="70;52;70" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0.15;0.5" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="60" y="122" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="74" font-weight="800" fill="url(#name)">Vxlancity.</text>
+  <text x="63" y="170" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="2.5" fill="#D8B4FE">DEVELOPER &#183; UI/UX &#183; PERFORMANCE</text>
+
+  <rect x="60" y="192" height="4" rx="2" width="0" fill="#A855F7">
+    <animate attributeName="width" values="0;320;320;0" dur="8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
